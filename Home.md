@@ -1,5 +1,4 @@
-# Home
-## **Welcome to the Moon functional genomics wiki!**
+# Moon group functional genomics wiki!
 
 This will go through some basic genomic analysis steps that will be useful in a wet-lab based environment.
 ***
