@@ -1,6 +1,4 @@
-# Creating reference genomes
-
-## Intro
+# ## Intro
 
 Parasites grown _in vitro_ can have unexpected genomic changes that we may later want to verify (for example gene deletions/duplications/SNPs).
 
